@@ -106,7 +106,7 @@ public:
             inventory[count++] = new Tablet(id, n, p, d);
             setColor(10); cout << "Tablet Added Successfully!\n"; setColor(15);
         } catch (const char* msg) { 
-            MessageBox(NULL, msg, "Error", MB_OK | MB_ICONERROR); 
+            MessageBoxA(NULL, msg, "Error", MB_OK | MB_ICONERROR);
         }
     }
 
@@ -120,7 +120,7 @@ public:
             cout << "Enter Volume (ml): "; cin >> v;
             inventory[count++] = new Syrup(id, n, p, v);
             setColor(10); cout << "Syrup Added Successfully!\n"; setColor(15);
-        } catch (const char* msg) { MessageBox(NULL, msg, "Error", MB_OK | MB_ICONERROR); }
+        } catch (const char* msg) { MessageBoxA(NULL, msg, "Error", MB_OK | MB_ICONERROR); }
     }
 
     void addEquipment() {
@@ -133,7 +133,7 @@ public:
             cout << "Enter Category: "; cin.ignore(); getline(cin, cat);
             inventory[count++] = new MedicalEquipment(id, n, p, cat);
             setColor(10); cout << "Equipment Added Successfully!\n"; setColor(15);
-        } catch (const char* msg) { MessageBox(NULL, msg, "Error", MB_OK | MB_ICONERROR); }
+        } catch (const char* msg) { MessageBoxA(NULL, msg, "Error", MB_OK | MB_ICONERROR); }
     }
 
     void displayInventory() {
@@ -191,7 +191,7 @@ public:
 };
 
 int main() {
-    MessageBox(NULL, "Welcome to Pharmaceutical Management System", "ACU Project", MB_OK | MB_ICONINFORMATION);
+    MessageBoxA(NULL, "Welcome to Pharmaceutical Management System", "ACU Project", MB_OK | MB_ICONINFORMATION);
     
     PharmacySystem app;
     int choice;
@@ -225,7 +225,7 @@ int main() {
             case 8: app.showStatistics(); break;
             case 9: app.clearConsole(); break;
             case 10: 
-                MessageBox(NULL, "System Closing...", "Exit", MB_OK);
+                MessageBoxA(NULL, "System Closing...", "Exit", MB_OK);
                 break;
             default: setColor(12); cout << "Invalid Selection!\n"; setColor(15);
         }
