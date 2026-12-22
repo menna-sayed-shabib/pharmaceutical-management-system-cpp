@@ -22,3 +22,7 @@ Academic project developed during my second-semester in Computer Science ( Facul
 
 ## How to Run (Windows)
 Compile pharmacy_system.cpp using a C++ compiler on Windows (such as MSVC cl or MinGW g++) and run the generated executable.
+
+## Screenshots
+![Add Tablet](add-tablet.png)
+![Console Output](console-output.png)
